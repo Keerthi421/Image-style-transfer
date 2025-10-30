@@ -6,18 +6,15 @@ Easily turn your ordinary photos into stunning works of art with this tool! Powe
 
 ## Example
 
-Transform your image using this project! Below is a demonstration using local project files:
+**Input Image:**
 
-<div align="center" style="display: flex; gap: 40px;">
-  <div style="text-align: center;">
-    <img src="testimg.jpeg" alt="Input Photo" width="300">
-    <p><b>Input Photo</b></p>
-  </div>
-  <div style="text-align: center;">
-    <img src="output.png" alt="Stylized Output" width="300">
-    <p><b>Stylized Output</b></p>
-  </div>
-</div>
+![Input Image](testimg.jpeg)
+
+**Output Image:**
+
+![Output Image](output.png)
+
+In this example, the input photo is transformed into artwork in the style of your chosen prompt (e.g., "Van Gogh style") using the provided model.
 
 ---
 
